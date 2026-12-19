@@ -24,15 +24,15 @@ if (hamburger && navLinks) {
 }
 
 // Efek Partikel Canvas
-const canvas = document.getElementById("particleCanvas");
-if (canvas) {
-  const ctx = canvas.getContext("2d");
-  let particlesArray = [];
+  const canvas = document.getElementById("particleCanvas");
+  if (canvas) {
+    const ctx = canvas.getContext("2d");
+    let particlesArray = [];
 
-  function setCanvasSize() {
-    canvas.width = window.innerWidth;
-    canvas.height = window.innerHeight;
-  }
+    function setCanvasSize() {
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+    }
 
   setCanvasSize();
   window.addEventListener("resize", () => {
